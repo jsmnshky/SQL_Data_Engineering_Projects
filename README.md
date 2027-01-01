@@ -9,3 +9,5 @@ Hands-on projects to reinforce core data engineering concepts from the SQL for D
 SQL-driven analysis of data engineer job market trends using advanced querying techniques.
 
 **Skills**: Complex joins, aggregations, analytical functions, data quality validation
+
+## [2_DW_Mart_Build/](./2_DW_Mart_Build/) - Data Warehouse and Data Mart: Build ETL Pipleline
