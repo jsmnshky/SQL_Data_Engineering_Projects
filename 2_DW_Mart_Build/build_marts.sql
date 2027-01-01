@@ -9,3 +9,9 @@
 
 -- Step 4: Create the skill demand mart and populate it with data from the fact and dimension tables
 .read 04_create_skill_mart.sql
+
+-- Step 5: Create the priority mart and populate it with data from the fact and dimension tables
+.read 05_create_priority_mart.sql
+
+-- Step 6: Update the priority mart with new roles and job postings
+.read 06_update_priority_mart.sql
